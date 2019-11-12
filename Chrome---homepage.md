@@ -31,20 +31,6 @@
       "idgroup": 0
     },
     "2": {
-      "id": 5,
-      "title": "Twitter",
-      "url": "https://twitter.com",
-      "thumbnail": "https://i.imgur.com/YRFvoOC.png",
-      "ts_created": 1475004853,
-      "visits": 160,
-      "visits_morning": 35,
-      "visits_afternoon": 47,
-      "visits_evening": 73,
-      "visits_night": 5,
-      "position": 2,
-      "idgroup": 0
-    },
-    "3": {
       "id": 4,
       "title": "Facebook",
       "url": "https://www.facebook.com",
@@ -58,7 +44,7 @@
       "position": 3,
       "idgroup": 0
     },
-    "4": {
+    "3": {
       "id": 11,
       "title": "Messenger",
       "url": "https://www.messenger.com/",
@@ -72,7 +58,7 @@
       "position": 4,
       "idgroup": 0
     },
-    "5": {
+    "4": {
       "id": 14,
       "title": "Feedly",
       "url": "http://feedly.com",
@@ -86,7 +72,7 @@
       "position": 5,
       "idgroup": 0
     },
-    "6": {
+    "5": {
       "id": 7,
       "title": "GitHub",
       "url": "https://github.com",
@@ -100,7 +86,7 @@
       "position": 6,
       "idgroup": 0
     },
-    "7": {
+    "6": {
       "id": 15,
       "title": "YouTube",
       "url": "http://www.youtube.com",
@@ -114,7 +100,7 @@
       "position": 7,
       "idgroup": 0
     },
-    "8": {
+    "7": {
       "id": 3,
       "title": "Gmail",
       "url": "https://mail.google.com",
@@ -128,7 +114,7 @@
       "position": 8,
       "idgroup": 0
     },
-    "9": {
+    "8": {
       "id": 16,
       "title": "DSK Direct",
       "url": "https://www.dskdirect.bg/page/default.aspx?xml_id=/bg-BG/.login",
@@ -142,35 +128,7 @@
       "position": 9,
       "idgroup": 0
     },
-    "10": {
-      "id": 8,
-      "title": "FUT Web App",
-      "url": "https://www.easports.com/fifa/ultimate-team/web-app",
-      "thumbnail": "http://i.imgur.com/wiVanGz.png",
-      "ts_created": 1476528673,
-      "visits": 248,
-      "visits_morning": 81,
-      "visits_afternoon": 71,
-      "visits_evening": 94,
-      "visits_night": 2,
-      "position": 10,
-      "idgroup": 0
-    },
-    "11": {
-      "id": 9,
-      "title": "Futhead",
-      "url": "http://www.futhead.com/",
-      "thumbnail": "https://i.imgur.com/7eKyEVy.png",
-      "ts_created": 1481263811,
-      "visits": 1,
-      "visits_morning": 40,
-      "visits_afternoon": 36,
-      "visits_evening": 56,
-      "visits_night": 1,
-      "position": 11,
-      "idgroup": 0
-    },
-    "12": {
+    "9": {
       "id": 17,
       "title": "Sportal",
       "url": "http://www.sportal.bg/",
@@ -184,35 +142,7 @@
       "position": 12,
       "idgroup": 0
     },
-    "13": {
-      "id": 18,
-      "title": "Gong",
-      "url": "https://gong.bg/",
-      "thumbnail": "https://i.imgur.com/d8lij7u.png",
-      "ts_created": 1491850299,
-      "visits": 120,
-      "visits_morning": 30,
-      "visits_afternoon": 32,
-      "visits_evening": 52,
-      "visits_night": 6,
-      "position": 13,
-      "idgroup": 0
-    },
-    "14": {
-      "id": 30,
-      "title": "Todoist",
-      "url": "https://todoist.com/",
-      "thumbnail": "https://i.imgur.com/vKYt3Fu.png",
-      "ts_created": 1543259429,
-      "visits": 7,
-      "visits_morning": 3,
-      "visits_afternoon": 0,
-      "visits_evening": 4,
-      "visits_night": 0,
-      "position": 14,
-      "idgroup": 0
-    },
-    "15": {
+    "10": {
       "id": 10,
       "title": "Pocket",
       "url": "https://getpocket.com/",
@@ -226,7 +156,7 @@
       "position": 15,
       "idgroup": 0
     },
-    "16": {
+    "11": {
       "id": 26,
       "title": "Goodreads",
       "url": "https://www.goodreads.com/",
@@ -240,7 +170,7 @@
       "position": 16,
       "idgroup": 0
     },
-    "17": {
+    "12": {
       "id": 24,
       "title": "IMDB",
       "url": "http://www.imdb.com/",
@@ -254,7 +184,7 @@
       "position": 17,
       "idgroup": 0
     },
-    "18": {
+    "13": {
       "id": 20,
       "title": "TV Calendar",
       "url": "http://www.pogdesign.co.uk/cat/",
@@ -268,7 +198,7 @@
       "position": 18,
       "idgroup": 0
     },
-    "19": {
+    "14": {
       "id": 25,
       "title": "Netflix",
       "url": "https://www.netflix.com/browse",
@@ -282,7 +212,7 @@
       "position": 19,
       "idgroup": 0
     },
-    "20": {
+    "15": {
       "id": 31,
       "title": "HBO GO",
       "url": "https://hbogo.bg",
@@ -296,7 +226,7 @@
       "position": 20,
       "idgroup": 0
     },
-    "21": {
+    "16": {
       "id": 22,
       "title": "Arenabg",
       "url": "https://arenabg.com/torrents/",
@@ -310,7 +240,7 @@
       "position": 21,
       "idgroup": 0
     },
-    "22": {
+    "17": {
       "id": 21,
       "title": "Zamunda",
       "url": "http://zamunda.net/bananas",
@@ -324,7 +254,7 @@
       "position": 22,
       "idgroup": 0
     },
-    "23": {
+    "18": {
       "id": 23,
       "title": "zelka",
       "url": "http://zelka.org/browse.php",
@@ -338,7 +268,7 @@
       "position": 23,
       "idgroup": 0
     },
-    "24": {
+    "19": {
       "id": 27,
       "title": "Laracasts",
       "url": "https://laracasts.com/",
@@ -351,87 +281,75 @@
       "visits_night": 0,
       "position": 24,
       "idgroup": 0
-    },
-    "25": {
-      "id": 29,
-      "title": "Microsoft ToDo",
-      "url": "https://todo.microsoft.com/",
-      "thumbnail": "http://i.imgur.com/ppjdRAW.png",
-      "ts_created": 1502344613,
-      "visits": 4,
-      "visits_morning": 3,
-      "visits_afternoon": 0,
-      "visits_evening": 1,
-      "visits_night": 0,
-      "position": 25,
-      "idgroup": 0
     }
   },
   "settings": {
-    "firstTime": "false",
-    "options.alwaysNewTab": "0",
-    "options.apps.show": "0",
-    "options.apps.theme": "dark",
     "options.background": "images/themes/light/background_top.jpg",
-    "options.backgroundPattern": "images/themes/light/background_strip.jpg",
-    "options.backgroundPosition": "right top",
-    "options.backgroundSize": "contain",
-    "options.centerThumbnailsVertically": "1",
-    "options.centerVertically": "1",
-    "options.colors.bg": "F5F5F5",
-    "options.colors.border": "CCCCCC",
-    "options.colors.borderover": "999999",
-    "options.colors.dialbg": "FFFFFF",
-    "options.colors.dialbginner": "FFFFFF",
-    "options.colors.dialbginnerover": "FFFFFF",
-    "options.colors.dialbgover": "FFFFFF",
-    "options.colors.title": "8C7E7E",
-    "options.colors.titleover": "333333",
-    "options.columns": "6",
-    "options.customCss": "html, #container { background: #f6f6f6 !important; }\n.link a { background-color: transparent !important; border: 0 !important; }\n.link .thumbnail_container { background-color: transparent !important; }\n.link .title { color: #444 !important; }",
-    "options.darkTheme": "0",
-    "options.defaultGroupColor": "#FFF",
-    "options.defaultGroupName": "Home",
-    "options.dialSpace": "90",
-    "options.dialspacing": "24",
-    "options.dialstyle.corners": "4",
-    "options.dialstyle.shadow": "none",
-    "options.fontface": "Helvetica,\"Helvetica Nueue\";arial,sans-serif;",
-    "options.fontsize": "12",
-    "options.fontstyle": "font-weight:normal;font-style:normal;",
-    "options.highlight": "0",
-    "options.installation_time": "1475004825",
-    "options.keepActiveGroup": "1",
-    "options.order": "position",
-    "options.padding": "4",
-    "options.refreshThumbnails": "0",
-    "options.repeatbackground": "repeat-x",
-    "options.scrollLayout": "1",
-    "options.showAddButton": "0",
     "options.showContextMenu": "0",
-    "options.showOptionsButton": "0",
-    "options.showSearch": "1",
-    "options.showTitle": "1",
-    "options.showVisits": "0",
-    "options.sidebar": "0",
-    "options.sidebar.showApps": "1",
-    "options.sidebar.showBookmarks": "0",
-    "options.sidebar.showHistory": "1",
-    "options.thumbnailQuality": "high",
-    "options.thumbnailRatio": "1",
-    "options.titleAlign": "center",
+    "sys.rows": "5",
+    "options.padding": "4",
+    "options.colors.title": "8C7E7E",
+    "options.colors.bg": "F5F5F5",
+    "options.order": "position",
+    "options.dialSpace": "90",
+    "options.centerThumbnailsVertically": "1",
+    "refresh_id": "",
     "refreshThumbnail": "",
     "refresh_create": "false",
-    "refresh_id": "",
-    "refresh_url": "",
-    "requestThumbnail": "",
-    "sys.cellspacing": "24",
-    "sys.cols": "6",
+    "options.darkTheme": "0",
+    "options.thumbnailRatio": "1",
+    "options.colors.dialbginner": "FFFFFF",
+    "options.sidebar.showBookmarks": "0",
+    "options.columns": "6",
+    "options.colors.borderover": "999999",
+    "options.repeatbackground": "repeat-x",
+    "options.titleAlign": "center",
+    "options.fontsize": "12",
+    "options.dialstyle.shadow": "none",
+    "options.dialspacing": "24",
+    "options.fontface": "Helvetica,\"Helvetica Nueue\";arial,sans-serif;",
+    "options.highlight": "0",
+    "options.showAddButton": "0",
     "sys.containerwidth": "1272px",
+    "options.dialstyle.corners": "4",
     "sys.dialheight": "133.2",
-    "sys.dialwidth": "192",
+    "options.refreshThumbnails": "0",
+    "options.apps.show": "1",
+    "options.sidebar.showApps": "1",
+    "options.sidebar.showHistory": "1",
+    "options.defaultGroupName": "Home",
+    "options.defaultGroupColor": "#FFF",
+    "options.backgroundSize": "contain",
+    "options.showOptionsButton": "0",
+    "options.fontstyle": "font-weight:normal;font-style:normal;",
+    "options.scrollLayout": "1",
+    "options.backgroundPattern": "images/themes/light/background_strip.jpg",
+    "options.keepActiveGroup": "1",
+    "options.colors.titleover": "333333",
+    "options.colors.dialbg": "FFFFFF",
+    "options.colors.dialbginnerover": "FFFFFF",
     "sys.groups": "0",
-    "sys.rows": "5",
+    "options.colors.border": "CCCCCC",
+    "sys.dialwidth": "192",
+    "firstTime": "false",
+    "options.centerVertically": "1",
+    "options.sidebar": "0",
+    "settat2": "{\"o\":1,\"u\":\"https://speedial2.com\",\"pii\":{\"data\":\"eyJibGFja2xpc3QiOnsiZ29vZ2xldHJhbnNsYXRlIjoidHJhbnNsYXRlLmdvb2dsZSJ9LCJjYWNoZSI6ImRhaWx5LXVybHMuYjMybGIzLjAwMDEudXNlMS5jYWNoZS5hbWF6b25hd3MuY29tIiwicGFyYW13aGl0ZWxpc3QiOiJxdWVyeSxxLHN1LHAsc2VhcmNoZm9yLHMsZG9tYWluLHFzLHRlcm0sc2VhcmNoLGssc2VhcmNocXVyZXksbnEsa2V5d29yZHMsa3csa2V5d29yZCx0ZXJtcyxzZWFyY2hfd29yZCxyZGF0YSxkYXRhLHFrdyxtdCxxdCx3LGtleSx0ZXh0LHdkLHdvcmQsc2l0ZXNlYXJjaHF1ZXJ5LHNlYXJjaF9xdWVyeSIsInBhdGhzIjp7ImVtYWlsIjoiKFthLXpBLVpdKz86KT8oPzpbYS16QS1aMC05ISMkJSYnKisvP15fYHt8fX4tXSsoPzpcXC5bYS16QS1aMC05ISMkJSYnKisvP15fYHt8fX4tXSspKnxcIig/OltcXHgwMS1cXHgwOFxceDBiXFx4MGNcXHgwZS1cXHgxZlxceDIxXFx4MjMtXFx4NWJcXHg1ZC1cXHg3Zl18XFxcXFtcXHgwMS1cXHgwOVxceDBiXFx4MGNcXHgwZS1cXHg3Zl0pKlwiKUAoPzooPzpbYS16QS1aMC05XSg/OlthLXpBLVowLTktXSpbYS16QS1aMC05XSk/XFwuKStbYS16QS1aMC05XSg/OlthLXpBLVowLTktXSpbYS16QS1aMC05XSk/fFxcWyg/Oig/OjI1WzAtNV18MlswLTRdWzAtOV18WzAxXT9bMC05XVswLTldPylcXC4pezN9KD86MjVbMC01XXwyWzAtNF1bMC05XXxbMDFdP1swLTldWzAtOV0/fFthLXpBLVowLTktXSpbYS16QS1aMC05XTooPzpbXFx4MDEtXFx4MDhcXHgwYlxceDBjXFx4MGUtXFx4MWZcXHgyMS1cXHg1YVxceDUzLVxceDdmXXxcXFxcW1xceDAxLVxceDA5XFx4MGJcXHgwY1xceDBlLVxceDdmXSkrKVxcXSkifSwic2l0ZXdoaXRlbGlzdCI6InlvdXR1YmUuY29tLGdvb2dsZS5jb20sYW1hem9uLmNvbSxlYmF5LmNvbSIsInVybC10aHJlc2hvbGQiOiIyIiwidXJscGFyYW1zIjp7ImFjY291bnQiOiJhY2NvdW50PS4qIiwiYWRkcmVzcyI6ImFkZHJlc3M9LioiLCJlbWFpbCI6ImVtYWlsPS4qIiwiZW1haWwyIjoiLio9KD86W2EtekEtWjAtOSEjJCUmJyorLz9eX2B7fH1+LV0rKD86XFwuW2EtekEtWjAtOSEjJCUmJyorLz9eX2B7fH1+LV0rKSp8XCIoPzpbXFx4MDEtXFx4MDhcXHgwYlxceDBjXFx4MGUtXFx4MWZcXHgyMVxceDIzLVxceDViXFx4NWQtXFx4N2ZdfFxcXFxbXFx4MDEtXFx4MDlcXHgwYlxceDBjXFx4MGUtXFx4N2ZdKSpcIikoQHwlNDApKD86KD86W2EtekEtWjAtOV0oPzpbYS16QS1aMC05LV0qW2EtekEtWjAtOV0pP1xcLikrW2EtekEtWjAtOV0oPzpbYS16QS1aMC05LV0qW2EtekEtWjAtOV0pP3xcXFsoPzooPzoyNVswLTVdfDJbMC00XVswLTldfFswMV0/WzAtOV1bMC05XT8pXFwuKXszfSg/OjI1WzAtNV18MlswLTRdWzAtOV18WzAxXT9bMC05XVswLTldP3xbYS16QS1aMC05LV0qW2EtekEtWjAtOV06KD86W1xceDAxLVxceDA4XFx4MGJcXHgwY1xceDBlLVxceDFmXFx4MjEtXFx4NWFcXHg1My1cXHg3Zl18XFxcXFtcXHgwMS1cXHgwOVxceDBiXFx4MGNcXHgwZS1cXHg3Zl0pKylcXF0pIiwiZ2VuZGVyIjoiZ2VuZGVyPS4qIiwiZ2VuZGVyMiI6Ii4qPS4qKG1hbGV8ZmVtYWxlKS4qIiwiZ2VuZGVyMyI6Im1hbGU9LioiLCJuYW1lIjoiLiooZmlyc3R8bGFzdHxtaWR8bWFpZHxzdXIpLioobmFtZSkuKj0uKiIsInBhc3MiOiJwYXNzPS4qIiwicGhvbmUiOiJwaG9uZT0oJTJCKT9bMC05K1xcKFxcKSNcXC5cXHNcXC9leHQtXXs3LH0iLCJ0ZWwiOiJ0ZWw9KCUyQik/WzAtOStcXChcXCkjXFwuXFxzXFwvZXh0LV17Nyx9IiwidXNlciI6InVzZXI9LioifX0=\",\"version\":1}}",
+    "options.backgroundPosition": "right top",
+    "options.enableRecommender": "0",
+    "options.alwaysNewTab": "0",
+    "options.installation_time": "1475004825",
+    "requestThumbnail": "",
+    "options.showSearch": "1",
+    "options.thumbnailQuality": "high",
+    "options.showVisits": "0",
+    "options.customCss": "html, #container { background: #f6f6f6 !important; }\n.link a { background-color: transparent !important; border: 0 !important; }\n.link .thumbnail_container { background-color: transparent !important; }\n.link .title { color: #444 !important; }",
+    "options.colors.dialbgover": "FFFFFF",
+    "sys.cellspacing": "24",
+    "refresh_url": "",
+    "sys.cols": "6",
+    "options.showTitle": "1",
+    "options.apps.theme": "dark",
     "sys.rowspacing": "24"
   }
 }
