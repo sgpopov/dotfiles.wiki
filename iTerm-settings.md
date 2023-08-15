@@ -28,6 +28,6 @@ send hex code
 * move back to the beginning of the line (`cmd ⌘` + `left ←`)
 
 ```
-sned hex code
+send hex code
 0x01
 ```
