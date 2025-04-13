@@ -9,10 +9,10 @@
       "title": "Gmail",
       "ts_created": 1475004853,
       "url": "https://mail.google.com",
-      "visits": 120,
-      "visits_afternoon": 34,
-      "visits_evening": 10,
-      "visits_morning": 76,
+      "visits": 152,
+      "visits_afternoon": 42,
+      "visits_evening": 23,
+      "visits_morning": 87,
       "visits_night": 0
     },
     {
@@ -23,10 +23,10 @@
       "title": "Facebook",
       "ts_created": 1475004853,
       "url": "https://www.facebook.com",
-      "visits": 529,
+      "visits": 535,
       "visits_afternoon": 160,
-      "visits_evening": 195,
-      "visits_morning": 166,
+      "visits_evening": 197,
+      "visits_morning": 170,
       "visits_night": 8
     },
     {
@@ -37,10 +37,10 @@
       "title": "GitHub",
       "ts_created": 1475004853,
       "url": "https://github.com",
-      "visits": 38,
-      "visits_afternoon": 24,
-      "visits_evening": 5,
-      "visits_morning": 9,
+      "visits": 77,
+      "visits_afternoon": 40,
+      "visits_evening": 14,
+      "visits_morning": 23,
       "visits_night": 0
     },
     {
@@ -51,8 +51,8 @@
       "title": "Pocket",
       "ts_created": 1481263878,
       "url": "https://getpocket.com/",
-      "visits": 103,
-      "visits_afternoon": 32,
+      "visits": 104,
+      "visits_afternoon": 33,
       "visits_evening": 42,
       "visits_morning": 29,
       "visits_night": 0
@@ -65,10 +65,10 @@
       "title": "Messenger",
       "ts_created": 1491848979,
       "url": "https://www.messenger.com/",
-      "visits": 244,
-      "visits_afternoon": 84,
-      "visits_evening": 107,
-      "visits_morning": 52,
+      "visits": 255,
+      "visits_afternoon": 88,
+      "visits_evening": 111,
+      "visits_morning": 55,
       "visits_night": 1
     },
     {
@@ -79,10 +79,10 @@
       "title": "Dnevnik",
       "ts_created": 1491849247,
       "url": "http://www.dnevnik.bg/",
-      "visits": 390,
-      "visits_afternoon": 108,
-      "visits_evening": 104,
-      "visits_morning": 160,
+      "visits": 408,
+      "visits_afternoon": 114,
+      "visits_evening": 112,
+      "visits_morning": 164,
       "visits_night": 18
     },
     {
@@ -93,10 +93,10 @@
       "title": "Twitter",
       "ts_created": 1491849674,
       "url": "https://twitter.com/",
-      "visits": 36,
+      "visits": 38,
       "visits_afternoon": 12,
       "visits_evening": 7,
-      "visits_morning": 15,
+      "visits_morning": 17,
       "visits_night": 2
     },
     {
@@ -121,8 +121,8 @@
       "title": "YouTube",
       "ts_created": 1491850088,
       "url": "http://www.youtube.com",
-      "visits": 259,
-      "visits_afternoon": 85,
+      "visits": 261,
+      "visits_afternoon": 87,
       "visits_evening": 108,
       "visits_morning": 59,
       "visits_night": 7
@@ -135,10 +135,10 @@
       "title": "DSK Direct",
       "ts_created": 1491850173,
       "url": "https://www.dskdirect.bg/page/default.aspx?xml_id=/bg-BG/.login",
-      "visits": 21,
-      "visits_afternoon": 8,
+      "visits": 24,
+      "visits_afternoon": 10,
       "visits_evening": 2,
-      "visits_morning": 11,
+      "visits_morning": 12,
       "visits_night": 0
     },
     {
@@ -149,30 +149,30 @@
       "title": "Sportal",
       "ts_created": 1491850215,
       "url": "http://www.sportal.bg/",
-      "visits": 1099,
-      "visits_afternoon": 318,
-      "visits_evening": 450,
-      "visits_morning": 301,
+      "visits": 1112,
+      "visits_afternoon": 322,
+      "visits_evening": 457,
+      "visits_morning": 303,
       "visits_night": 30
     },
     {
       "id": 20,
       "idgroup": 0,
-      "position": 14,
+      "position": 15,
       "thumbnail": "https://i.imgur.com/UCTTh9s.png",
       "title": "TV Calendar",
       "ts_created": 1491850530,
       "url": "http://www.pogdesign.co.uk/cat/",
-      "visits": 92,
-      "visits_afternoon": 28,
-      "visits_evening": 31,
-      "visits_morning": 31,
+      "visits": 102,
+      "visits_afternoon": 33,
+      "visits_evening": 34,
+      "visits_morning": 33,
       "visits_night": 2
     },
     {
       "id": 27,
       "idgroup": 0,
-      "position": 15,
+      "position": 14,
       "thumbnail": "https://i.imgur.com/edSsaST.png",
       "title": "Laracasts",
       "ts_created": 1492704722,
@@ -191,10 +191,10 @@
       "title": "Todoist ",
       "ts_created": 1695539464,
       "url": "https://todoist.com/",
-      "visits": 35,
+      "visits": 37,
       "visits_afternoon": 12,
       "visits_evening": 2,
-      "visits_morning": 21,
+      "visits_morning": 23,
       "visits_night": 0
     },
     {
@@ -205,10 +205,10 @@
       "title": "Google Drive",
       "ts_created": 1695539613,
       "url": "https://drive.google.com/drive/my-drive",
-      "visits": 28,
-      "visits_afternoon": 10,
+      "visits": 36,
+      "visits_afternoon": 16,
       "visits_evening": 2,
-      "visits_morning": 16,
+      "visits_morning": 18,
       "visits_night": 0
     },
     {
@@ -219,10 +219,10 @@
       "title": "Notion",
       "ts_created": 1695540245,
       "url": "https://www.notion.so/",
-      "visits": 33,
-      "visits_afternoon": 9,
-      "visits_evening": 0,
-      "visits_morning": 24,
+      "visits": 37,
+      "visits_afternoon": 10,
+      "visits_evening": 1,
+      "visits_morning": 26,
       "visits_night": 0
     },
     {
@@ -233,8 +233,8 @@
       "title": "Tradingview ",
       "ts_created": 1741591432,
       "url": "https://www.tradingview.com/",
-      "visits": 0,
-      "visits_afternoon": 0,
+      "visits": 2,
+      "visits_afternoon": 2,
       "visits_evening": 0,
       "visits_morning": 0,
       "visits_night": 0
@@ -246,7 +246,21 @@
       "thumbnail": "https://i.imgur.com/Ot9sqDx.png",
       "title": "cTrader",
       "ts_created": 1741591440,
-      "url": "https://ctrader.com/",
+      "url": "https://app.ctrader.com/",
+      "visits": 0,
+      "visits_afternoon": 0,
+      "visits_evening": 0,
+      "visits_morning": 0,
+      "visits_night": 0
+    },
+    {
+      "id": 37,
+      "idgroup": 0,
+      "position": 999,
+      "thumbnail": "https://i.imgur.com/6BeBOfj.png",
+      "title": "Home Assistant",
+      "ts_created": 1744540545,
+      "url": "http://svilen-optiplex-7050.local:8123/",
       "visits": 0,
       "visits_afternoon": 0,
       "visits_evening": 0,
@@ -278,18 +292,20 @@
       "thumbnailRatio": 1
     },
     "centeredLayout": 1,
-    "columns": 6,
+    "columns": 7,
     "contextMenu": 0,
     "defaultGroupName": "Home",
+    "headerStyle": "default",
     "keepActiveGroup": 1,
-    "maxWidth": 1680,
+    "maxWidth": 1440,
     "openInNewTab": 0,
     "orderBy": "manual",
     "orderGroupsBy": "manual",
     "showAddButton": 0,
     "sidebar": 0,
     "sidebarBookmarks": 0,
-    "spacing": 20,
+    "sidebarBookmarksOrder": "auto",
+    "spacing": 32,
     "theme": {
       "dark": {
         "backgroundColor": "#202124",
@@ -322,7 +338,7 @@
         "uiBackgroundColor": "#f5f5f5ff",
         "uiTextColor": "#111111"
       },
-      "theme": "light"
+      "theme": "auto"
     },
     "uuid": "724e9c15-8760-6756-6908-a0d313d001ef"
   }
